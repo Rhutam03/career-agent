@@ -1,0 +1,27 @@
+[project]
+name = "career-agent"
+version = "0.1.0"
+description = "A chatbot that answers questions about me, with retrieval and an evaluator loop"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "gradio>=5.49.0",
+    "langchain-openai>=0.3.35",
+    "langgraph>=0.6.10",
+    "langgraph-checkpoint-sqlite>=2.0.11",
+    "mcp[cli]>=1.17.0,<2.0.0",
+    "openai>=1.109.0",
+    "openai-agents>=0.3.3",
+    "pydantic>=2.11.0",
+    "pypdf>=6.1.0",
+    "python-dotenv>=1.1.0",
+    "requests>=2.32.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["career_agent"]

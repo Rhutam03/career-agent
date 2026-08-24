@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Rebuilt from the profile documents by knowledge.py
+profile_index/
+
+# Local runtime state
+visitor_memory.db
+graph_checkpoints.db
+.DS_Store
