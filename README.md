@@ -74,6 +74,7 @@ uv sync
 ```
 
 ```
+uv run pytest                                # offline tests: chunking, memory, the log
 uv run python -m career_agent.knowledge      # build the vector index, then show a sample search
 uv run python -m career_agent.app            # chat interface
 uv run python -m career_agent.score_report   # what the evaluator has been saying
